@@ -1,0 +1,3 @@
+- [ ] Code follows project style guidelines.
+- [ ] Unit tests added/passed for new features.
+- [ ] No sensitive keys or secrets committed.
